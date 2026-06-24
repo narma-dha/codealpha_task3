@@ -67,8 +67,3 @@ St. Joseph's College of Engineering
 
 This project is for educational and internship learning purposes only.
 
-
-If you want, I can also:
-✔ Customize it exactly for your **Task 3 (NLP / Image / ML project)**  
-✔ Add **badges + GitHub profile styling**  
-✔ Make it look like a **top internship project README**
